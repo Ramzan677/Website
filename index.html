@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Websites - Developed by Ramzan Ahsan</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+            color: #fff;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        header {
+            text-align: center;
+            padding: 40px 0;
+            position: relative;
+        }
+        
+        .title {
+            font-size: 3.5rem;
+            font-weight: 800;
+            background: linear-gradient(45deg, #ff00cc, #3333ff, #00ccff);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-shadow: 0 0 15px rgba(255, 0, 204, 0.5);
+            margin-bottom: 10px;
+            animation: glow 3s ease-in-out infinite alternate;
+        }
+        
+        .subtitle {
+            font-size: 1.5rem;
+            color: #a0a0e0;
+            text-shadow: 0 0 10px rgba(160, 160, 224, 0.5);
+            margin-bottom: 30px;
+        }
+        
+        .websites-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+            margin: 40px 0;
+        }
+        
+        .website-card {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 25px;
+            transition: transform 0.3s, box-shadow 0.3s;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .website-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 25px rgba(0, 200, 255, 0.4);
+        }
+        
+        .website-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, #ff00cc, #3333ff, #00ccff);
+        }
+        
+        .website-name {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            color: #fff;
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+        }
+        
+        .website-description {
+            color: #c0c0e0;
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+        
+        .website-link {
+            display: inline-block;
+            background: linear-gradient(45deg, #ff00cc, #3333ff);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            box-shadow: 0 0 15px rgba(51, 51, 255, 0.5);
+        }
+        
+        .website-link:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px rgba(51, 51, 255, 0.8);
+        }
+        
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            margin-top: 50px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .footer-title {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            color: #fff;
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+        }
+        
+        .whatsapp-group {
+            display: inline-flex;
+            align-items: center;
+            background: linear-gradient(45deg, #25D366, #128C7E);
+            color: white;
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.2rem;
+            margin: 20px 0;
+            transition: all 0.3s;
+            box-shadow: 0 0 20px rgba(37, 211, 102, 0.5);
+        }
+        
+        .whatsapp-group:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 25px rgba(37, 211, 102, 0.8);
+        }
+        
+        .whatsapp-group i {
+            margin-right: 10px;
+            font-size: 1.5rem;
+        }
+        
+        .copyright {
+            margin-top: 20px;
+            color: #a0a0e0;
+            font-size: 0.9rem;
+        }
+        
+        @keyframes glow {
+            from {
+                text-shadow: 0 0 10px rgba(255, 0, 204, 0.5);
+            }
+            to {
+                text-shadow: 0 0 20px rgba(51, 51, 255, 0.8), 0 0 30px rgba(0, 204, 255, 0.6);
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .title {
+                font-size: 2.5rem;
+            }
+            
+            .subtitle {
+                font-size: 1.2rem;
+            }
+            
+            .websites-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="title">Free Websites</h1>
+            <p class="subtitle">Developed by Ramzan Ahsan</p>
+        </header>
+        
+        <div class="websites-grid">
+            <div class="website-card">
+                <h3 class="website-name">Simdata Website</h3>
+                <p class="website-description">A comprehensive data management solution for your simulation needs.</p>
+                <a href="https://data-eight-puce.vercel.app/" class="website-link" target="_blank">Visit Website</a>
+            </div>
+            
+            <div class="website-card">
+                <h3 class="website-name">Ramzan Toolkit</h3>
+                <p class="website-description">A collection of essential tools for developers and everyday users.</p>
+                <a href="https://ramzan-toolkit.vercel.app/" class="website-link" target="_blank">Visit Website</a>
+            </div>
+            
+            <div class="website-card">
+                <h3 class="website-name">Website Code Scraper</h3>
+                <p class="website-description">Extract and analyze code from any website with this powerful tool.</p>
+                <a href="https://website-scraper-iota.vercel.app/" class="website-link" target="_blank">Visit Website</a>
+            </div>
+            
+            <div class="website-card">
+                <h3 class="website-name">Text to Image Generator</h3>
+                <p class="website-description">Transform your text into stunning visual representations instantly.</p>
+                <a href="https://image-six-three.vercel.app/" class="website-link" target="_blank">Visit Website</a>
+            </div>
+            
+            <div class="website-card">
+                <h3 class="website-name">TikTok Video Downloader</h3>
+                <p class="website-description">Download your favorite TikTok videos without watermarks.</p>
+                <a href="https://tikdown-three.vercel.app/" class="website-link" target="_blank">Visit Website</a>
+            </div>
+            
+            <div class="website-card">
+                <h3 class="website-name">AI Chat</h3>
+                <p class="website-description">Experience next-generation conversational AI with this chat platform.</p>
+                <a href="https://chat-ivory-tau.vercel.app/" class="website-link" target="_blank">Visit Website</a>
+            </div>
+            
+            <div class="website-card">
+                <h3 class="website-name">APK Search Engine</h3>
+                <p class="website-description">Find and download Android APK files safely and easily.</p>
+                <a href="https://apk-jade.vercel.app/" class="website-link" target="_blank">Visit Website</a>
+            </div>
+            
+            <div class="website-card">
+                <h3 class="website-name">SMS Bomber</h3>
+                <p class="website-description">A powerful tool for testing SMS services (use responsibly).</p>
+                <a href="https://bomber-mu.vercel.app/" class="website-link" target="_blank">Visit Website</a>
+            </div>
+            
+            <div class="website-card">
+                <h3 class="website-name">Tamasha Package</h3>
+                <p class="website-description">Entertainment package with various media tools and resources.</p>
+                <a href="https://tamasha-omega.vercel.app/" class="website-link" target="_blank">Visit Website</a>
+            </div>
+            
+            <div class="website-card">
+                <h3 class="website-name">HaroonxRamzan Toolkit</h3>
+                <p class="website-description">Collaborative toolkit with a wide range of utilities and features.</p>
+                <a href="https://toolkit-azure.vercel.app/" class="website-link" target="_blank">Visit Website</a>
+            </div>
+            
+            <div class="website-card">
+                <h3 class="website-name">Sora Video Downloader</h3>
+                <p class="website-description">Download videos from various platforms with this versatile tool.</p>
+                <a href="https://sora-gamma-ten.vercel.app/" class="website-link" target="_blank">Visit Website</a>
+            </div>
+        </div>
+        
+        <footer>
+            <h2 class="footer-title">Join Our Community</h2>
+            <a href="https://chat.whatsapp.com/LoafyPWMGOv88oElxdwOB8" class="whatsapp-group" target="_blank">
+                <i class="fab fa-whatsapp"></i> WhatsApp Group
+            </a>
+            <p class="copyright">© 2025 Free Websites | Developed by Ramzan Ahsan</p>
+        </footer>
+    </div>
+</body>
+</html>
